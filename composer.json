@@ -1,19 +1,33 @@
 {
-    "name": "ezsystems/ezsurvey-ls",
-    "description": "eZ Survey is a survey module for eZ Publish",
+    "name": "se7enxweb/ezsurvey",
+    "description": "Survey datatype and admin module for Exponential: build questionnaires inside content objects, collect answers on the site, and review, edit and export the results in the administration interface.",
     "type": "ezpublish-legacy-extension",
-    "license": "GPL-2.0",
+    "keywords": ["exponential", "exponential-extension", "ezpublish-legacy", "survey", "questionnaire", "poll", "form"],
+    "homepage": "https://github.com/se7enxweb/ezsurvey",
+    "license": "GPL-2.0-only",
     "authors": [
         {
-            "name": "eZ Publish dev-team & eZ Community",
-            "homepage": "https://github.com/ezsystems/ezsurvey/contributors"
+            "name": "eZ Systems AS and the community",
+            "homepage": "https://github.com/se7enxweb/ezsurvey/graphs/contributors",
+            "role": "Original authors"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
         }
     ],
-    "minimum-stability": "dev",
+    "support": {
+        "issues": "https://github.com/se7enxweb/ezsurvey/issues",
+        "source": "https://github.com/se7enxweb/ezsurvey"
+    },
     "require": {
-        "ezsystems/ezpublish-legacy-installer": "*"
+        "php": ">=8.0",
+        "se7enxweb/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "installer-name": "ezsurvey",
         "ezpublish-legacy-extension-name": "ezsurvey"
     }
 }

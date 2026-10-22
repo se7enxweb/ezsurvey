@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <software>
     <metadata>
-        <name>eZ Survey LS</name>
-        <version>dev-master</version>
-        <copyright>Copyright (C) 1999-2013 eZ Systems AS</copyright>
-        <license>For full copyright and license information view LICENSE file provided with this software.</license>
-        <info_url>https://github.com/ezsystems/ezsurvey</info_url>
+        <name>Exponential Survey</name>
+        <version>5.3.4</version>
+        <copyright>Copyright (C) 1999-2014 eZ Systems AS. Copyright (C) 2026 7x.</copyright>
+        <license>GNU General Public License v2.0</license>
+        <info_url>https://github.com/se7enxweb/ezsurvey</info_url>
     </metadata>
 </software>
