@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/ezsurvey",
     "description": "Survey datatype and admin module for Exponential: build questionnaires inside content objects, collect answers on the site, and review, edit and export the results in the administration interface.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": ["exponential", "exponential-extension", "ezpublish-legacy", "survey", "questionnaire", "poll", "form"],
     "homepage": "https://github.com/se7enxweb/ezsurvey",
     "license": "GPL-2.0-only",
@@ -24,10 +24,11 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
         "installer-name": "ezsurvey",
+        "exponential-extension-name": "ezsurvey",
         "ezpublish-legacy-extension-name": "ezsurvey"
     }
 }
