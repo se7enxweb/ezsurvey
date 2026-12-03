@@ -277,3 +277,5 @@ GNU General Public License v2.0, see the `LICENSE` file.
 eZ Systems developed eZ Survey for eZ Publish, the content management system that Exponential continues, and
 maintained it with the community until release 5.3.3 (2014). 7x maintains it for Exponential since 2026: release 5.3.4 added the admin tab's icon and modernized the
 package files and this guide.
+
+**Official status:** Officially Approved for Exponential 6.

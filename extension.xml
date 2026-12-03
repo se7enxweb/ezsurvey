@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>Exponential Survey</name>
-        <version>5.3.5</version>
+        <version>5.3.6</version>
+        <status>approved</status>
         <copyright>Copyright (C) 1999-2014 eZ Systems AS. Copyright (C) 2026 7x.</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>https://github.com/se7enxweb/ezsurvey</info_url>
